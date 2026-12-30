@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-export BSW_IMAGE_PATH=""
+export BSW_IMAGE_PATH="/srv/bsw/1.0.0"
 kms="${1:?KmsOn or KmsOff is required}"
 
 # Sample check, so a failing build can be tried with a path that contains "fail".
