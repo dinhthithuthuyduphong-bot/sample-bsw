@@ -1,1 +1,1 @@
-#define CAN_TIMEOUT_MS 100
+#define CAN_TIMEOUT_MS 500
