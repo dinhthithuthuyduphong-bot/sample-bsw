@@ -1,1 +1,1 @@
-#define VOLTAGE_LIMIT 12
+#define VOLTAGE_LIMIT 14
