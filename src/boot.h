@@ -1,0 +1,1 @@
+#define BOOT_TIMEOUT_MS 900
