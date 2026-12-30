@@ -1,1 +1,1 @@
-#define DIAG_LEVEL 1
+#define DIAG_LEVEL 2
