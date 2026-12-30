@@ -1,1 +1,1 @@
-#define LOG_LEVEL 1
+#define LOG_LEVEL 2
