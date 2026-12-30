@@ -1,4 +1,4 @@
 #!/bin/bash
 MODEL="s6hc"
-TAG_NAME="SAMPLE_BSW_0.9.0"
-F195={55,66,77}
+TAG_NAME="DEMO_PRS_1"
+F195={66,77,88}

@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-bsw_path=""
+bsw_path="/srv/bsw/v1"
 kms="${1:?KmsOn or KmsOff is required}"
 
 # Sample check, so a failing build can be tried with a path that contains "fail".
