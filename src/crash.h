@@ -1,1 +1,1 @@
-#define CRASH_LIMIT 3
+#define CRASH_LIMIT 5
