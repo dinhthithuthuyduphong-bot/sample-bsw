@@ -1,1 +1,0 @@
-#define BROWNOUT_LIMIT 9
