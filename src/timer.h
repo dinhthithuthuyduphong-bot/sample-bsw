@@ -1,1 +1,1 @@
-#define TIMER_MS 20
+#define TIMER_MS 30
