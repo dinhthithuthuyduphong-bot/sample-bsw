@@ -1,1 +1,1 @@
-#define OTA_RETRY 1
+#define OTA_RETRY 3
