@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: bash byd/create_ota.sh KmsOn
+      - run: bash byd/create_csw_image_for_byd.sh KmsOn
       - name: Upload the output and print the link to the log
         env:
           AZURE_STORAGE_ACCOUNT: ${{ vars.AZURE_STORAGE_ACCOUNT }}
