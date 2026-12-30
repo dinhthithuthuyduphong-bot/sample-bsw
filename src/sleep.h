@@ -1,1 +1,1 @@
-#define SLEEP_DELAY_MS 100
+#define SLEEP_DELAY_MS 200
