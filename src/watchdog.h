@@ -1,0 +1,1 @@
+#define WATCHDOG_MS 50
